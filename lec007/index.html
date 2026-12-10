@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Form</title>
+</head>
+
+<body>
+    <div>
+        <h1>Sigma Web Dev Teacher - Hire</h1>
+        <form action="/submit" method="post">
+            <!-- Username -->
+            <label for="username">Enter your username:</label>
+            <input type="text" id="username" name="username" placeholder="Enter your name">
+            
+            <!-- Gender -->
+            <div>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </div>
+            
+            <!-- Subscription -->
+            <div>
+                <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+                <label for="subscribe">Subscribe to Tanay</label>
+            </div>
+            
+            <!-- Submit button -->
+            <div>
+                <button type="submit">Submit</button>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
