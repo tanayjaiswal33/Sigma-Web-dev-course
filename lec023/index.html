@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            /* if you write inline then margin and padding not work on top to avoid use inline-block */
+            border: 2px solid black;
+            display: inline-block;
+            padding: 45px;
+            margin: 34px;
+            display: flex;
+            justify-content: center;
+
+        }
+
+        .box1 {
+            /* display: none;
+            visibility: hidden; */
+        }
+    </style>
+</head>
+
+<body>
+    <!-- https://developer.mozilla.org/en-US/docs/Web/CSS/display -->
+    <div class="box">
+        i am boy
+    </div>
+    <div class="box box1">
+        also good
+    </div>
+    <span>how are you</span>
+    <span>and what are doing</span>
+</body>
+
+</html>
