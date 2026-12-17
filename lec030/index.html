@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS variables</title>
+    <style>
+        :root{
+            --color:blue;
+            --seccolor:rgb(105, 105, 221);
+            --defpad:23px;
+            --defop:0.3;
+        }
+    *{
+        padding:0;
+        margin: 0;
+    } 
+        ul{
+            display: flex;
+        }
+        ul li{
+            opacity: var(--defop);
+            list-style: none;
+            padding: var(--defpad);
+            border: 2px solid black;
+        }
+        ul li:first-child{
+            --color:rgb(70, 253, 37);
+            background-color: var(--color);
+        }
+        .first{
+            background-color: var(--color);
+        }
+        .second{
+            background-color: var(--seccolor);
+        }
+    </style>
+</head>
+<body>
+    <div class="first">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Topic</li>
+        </ul>
+    </div>
+    <div class="second">
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Possimus dignissimos deserunt libero veniam, omnis necessitatibus, repudiandae ex, totam earum neque esse nihil! Vel eum nihil doloribus odit incidunt, odio ullam commodi illum dicta ab quod in, alias mollitia. Laborum, quis natus doloremque rerum reprehenderit voluptates!</p>
+    </div>
+</body>
+</html>
